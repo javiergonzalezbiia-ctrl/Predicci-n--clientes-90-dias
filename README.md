@@ -67,7 +67,7 @@ El flujo completo está diseñado para correr sin costos en **Google Colab** o e
    ```
 3. **Ejecutar el pipeline:**
    * Abre `notebooks/Conecta_Machine_Learning.ipynb` en Google Colab.
-   * Asegúrate de tener `datos_conecta` en tu entorno o Google Drive.
+   * Asegúrate de tener `Bases de datos Proyecto` en tu entorno o Google Drive.
    * Ejecuta todas las celdas en orden para reproducir el análisis y regenerar `predicciones.csv`.
 
 ---
